@@ -613,3 +613,6 @@ body.zen .focus-exit{display:grid}
 @media (orientation:portrait){
   #toolRow{overflow-x:auto;overflow-y:hidden;touch-action:pan-x}
 }
+
+/* وضع التركيز: زووم في الركن التاني بعيد عن زرار القلم */
+body.zen #zoomHud{left:auto;right:14px;bottom:14px}
